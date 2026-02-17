@@ -1,0 +1,23 @@
+{
+  "name": "quickcapturesample",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "web": "expo start --web"
+  },
+  "dependencies": {
+    "@extrieve_technologies/quickcapture_react_native": "^1.0.14",
+    "expo": "~52.0.33",
+    "expo-asset": "~11.0.5",
+    "expo-dev-client": "~5.0.20",
+    "expo-status-bar": "~2.0.1",
+    "react": "18.3.1",
+    "react-native": "0.76.9",
+    "react-native-document-picker": "^9.3.1",
+    "react-native-file-viewer": "^2.1.5"
+  },
+  "private": true
+}
